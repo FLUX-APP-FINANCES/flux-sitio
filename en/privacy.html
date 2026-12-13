@@ -17,7 +17,7 @@
   </header>
 
   <h1>Privacy Policy</h1>
-  <p class="fecha">Last updated: 27 November 2026</p>
+  <p class="fecha">Last updated: 13 December 2026</p>
 
   <p>This policy explains how Flux handles your information. The app is developed and offered
      by <strong>Daniel Andrés Peláez Sierra</strong>, an individual domiciled in Bogotá D.C.,
@@ -43,7 +43,9 @@
      stored on your device.</p>
   <p><strong>From version 1.2</strong>, if your iPhone is signed in to iCloud and you have not
      turned off iCloud for Flux, the app syncs that data with the private database of your
-     iCloud account, so it shows up on your other devices with the same Apple ID. In that case
+     iCloud account, so it shows up on your other devices with the same Apple ID. Pending
+     messages (section 2) are the exception: from version 1.4 they stay only on your device and
+     are not synced. In that case
      it turns on by itself, without you having to switch it on, and you can turn it off in
      <em>Settings → your name → iCloud</em>. If you already used Flux before version 1.2 and
      had data saved, nothing is uploaded to your iCloud until the app tells you so, once, with
@@ -52,8 +54,7 @@
   <p>That storage is provided by Apple under its iCloud terms and its privacy policy, uses
      space in your iCloud plan, and is on Apple servers that may be outside your country,
      including the United States. Apple encrypts that data; unless you turn on iCloud's
-     <em>Advanced Data Protection</em>, Apple keeps the keys to that encryption, except for what
-     is end-to-end encrypted (section 2). Flux has no access to that database: we cannot view,
+     <em>Advanced Data Protection</em>, Apple keeps the keys to that encryption. Flux has no access to that database: we cannot view,
      download or modify its contents. Anyone who uses your same Apple ID on another device will
      be able to see that data in Flux.</p>
   <p><strong>Mainland China:</strong> if your App Store account region is mainland China, Flux
@@ -75,19 +76,18 @@
   <p>The text is analyzed inside your iPhone to extract the amount and the merchant. Flux does
      not send it to its own servers. Once the transaction is logged, the transaction is kept,
      not the text of the message. If Flux can't fully understand it, or if your plan doesn't
-     include automatic logging, the text is stored as a pending message along with the rest
-     of your data —on your iPhone and, if you use iCloud, in your iCloud account (section
-     1)— until you complete or dismiss it, and at that point it is deleted. It is also
+     include automatic logging, the text is stored as a pending message only on your
+     iPhone —it is not uploaded to iCloud and does not leave the phone— until you complete or dismiss it, and at that point it is deleted. It is also
      deleted with “Delete all my data”.</p>
-  <p>When a pending message reaches your iCloud, its text and the bank's name are stored with
-     <strong>end-to-end encryption</strong>: the keys are only on your devices, and neither
-     Apple nor we can read them. The rest of your data in iCloud —for example, that message's
-     amount and date, or the description of your transactions— uses the standard iCloud
-     encryption described in section 1.</p>
+  <p>Versions 1.2 and 1.3 did upload pending messages to your iCloud, with their text and the
+     bank's name under <strong>end-to-end encryption</strong> (the keys are only on your devices;
+     neither Apple nor we can read them). Any already there stay that way; you can delete them
+     along with the rest of Flux's data in your iCloud from <em>Settings → your name → iCloud →
+     Manage Storage</em>.</p>
   <p>We recommend that the automation only runs for purchase and transfer messages, not for
      messages with passwords or security codes. If your bank sends those codes with the same opening
-     as purchases, Flux does not log them as an expense: they stay among pending messages, on your
-     phone and with the encryption described above, and you dismiss them with one tap.</p>
+     as purchases, Flux does not log them as an expense: they stay among pending messages, only on
+     your phone, and you dismiss them with one tap.</p>
   <p>Flux has no access to your Messages app or your email: it cannot open them or search
      them. It only reads the text that the automation you created decides to hand it.</p>
 
@@ -201,7 +201,7 @@
      from them.</p>
 
   <h2>12. Effective date and changes to this policy</h2>
-  <p>This version of the policy is effective from <strong>27 November 2026</strong>.
+  <p>This version of the policy is effective from <strong>13 December 2026</strong>.
      Version 1.2 of Flux adds the iCloud sync described in section 1. Support messages are kept
      for the period stated in section 6; your financial data, until you erase it, as explained
      in section 8.</p>
